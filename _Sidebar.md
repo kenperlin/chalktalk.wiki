@@ -1,5 +1,5 @@
 * [Home](https://github.com/kenperlin/chalktalk/wiki)
-* [Installation/Running](https://github.com/kenperlin/chalktalk/wiki/Getting-Started)
+* [Installation/Running](https://github.com/kenperlin/chalktalk/wiki/Installation-Running)
 * [Creating a Sketch](https://github.com/kenperlin/chalktalk/wiki/Creating-a-Sketch)
 * [libraries](https://github.com/kenperlin/chalktalk/wiki/Libraries)
 
