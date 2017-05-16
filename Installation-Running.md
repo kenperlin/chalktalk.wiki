@@ -1,10 +1,15 @@
 # Installing Chalktalk
-
-Begin by downloading or cloning the Chalktalk repository in full.
-
+## Prerequise
 Next, ensure you have [Node.js](https://nodejs.org/en/) installed.
 
-Open a terminal window, `cd` into the `server` directory within Chalktalk, and run `npm install`. This will download Chalktalk's dependencies into the `server/node_modules` directory.
+## Install
+Begin by downloading or cloning the Chalktalk repository in full, then install the server's npm dependencies
+
+```
+git clone git@github.com:kenperlin/chalktalk.git   # download chalktalk
+cd ./chalktalk/server/
+npm install                                        # install chalktalk server's dependencies in server/node_modules
+```
 
 # Running Chalktalk
 
