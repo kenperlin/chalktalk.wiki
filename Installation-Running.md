@@ -1,9 +1,9 @@
 # Installing Chalktalk
 ## Prerequise
-Next, ensure you have [Node.js](https://nodejs.org/en/) installed.
+First, ensure you have [Node.js](https://nodejs.org/en/) installed.
 
 ## Install
-Begin by downloading or cloning the Chalktalk repository in full, then install the server's npm dependencies
+Next, download or clone the Chalktalk repository in full, then install the server's npm dependencies
 
 ```
 git clone git@github.com:kenperlin/chalktalk.git   # download chalktalk via git
