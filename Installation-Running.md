@@ -19,7 +19,7 @@ You should be able to just run the `run` script from the terminal. This will run
 
 ## Windows
 
-The `run` script doesn't work on Windows, but you can still run Chalktalk by running `node server/main.js`.
+The `run` script doesn't work on Windows, but you can still run Chalktalk by running `node server/main.js` from the Chalktalk directory (project's root).
 
 # Running Chalktalk
 Within your web browser, open `localhost:11235`. You can now use Chalktalk.
