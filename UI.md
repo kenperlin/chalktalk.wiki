@@ -4,8 +4,10 @@
 > Raw glyph is published > Single-click on it.
 
 ### How to see possible interactions with a glyph ?
-Press `[space]` > Fly over a glyph : radial context appear. 
-[image here]
+Press `[space]` > Fly over a glyph : radial context appear.
+
+![](https://i.stack.imgur.com/wFAAs.gif)
+
 Possible actions are written on the top, top-right, right, bottom-right, bottom, bottom-left, left, top-left of the shape. A dot `.` prefix means a `[left mouse click-then-release]` will be needed. A dash `-` prefix means a `[left-mouse click-keep-pressed-then-move]` will be needed.
 
 
@@ -26,9 +28,7 @@ Press `[space]` > Fly over your glyph : radial context appear
 ### How to toggle back (hide) a code ?
 Double code out of the code frame.
 
-### How to group object ?
-
-
+### How to group objects ?
 
 ### Which symbols to focus on for teaching ?
 - grapher
