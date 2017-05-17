@@ -1,4 +1,4 @@
-# Sketch.js
+# Sketch.js <!-- already title of the page ?-->
 
 ## API Overview
 
