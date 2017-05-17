@@ -1,16 +1,16 @@
 * [Home](./)
-* [Installation/Running](https://github.com/kenperlin/chalktalk/wiki/Installation-Running)
-* [Creating a Sketch](https://github.com/kenperlin/chalktalk/wiki/Creating-a-Sketch)
-* [libraries](https://github.com/kenperlin/chalktalk/wiki/Libraries)
+* [Installation/Running](Installation-Running)
+* [Creating a Sketch](./Creating-a-Sketch)
+* [libraries](./Libraries)
 
-    * [sketches](https://github.com/kenperlin/chalktalk/wiki/Sketches)
+    * [sketches](./Sketches)
 
-    * [utility](https://github.com/kenperlin/chalktalk/wiki/utility.js)
+    * [utility](./utility.js)
 
-    * [g](https://github.com/kenperlin/chalktalk/wiki/g.js)
+    * [g](./g.js)
 
-    * [sketch](https://github.com/kenperlin/chalktalk/wiki/Sketch)
+    * [sketch](./Sketch)
 
-    * [ctmodeler](https://github.com/kenperlin/chalktalk/wiki/Chalktalk-Modeler-For-HTML5)
+    * [ctmodeler](./Chalktalk-Modeler-For-HTML5)
 
-* [Usage and UI](https://github.com/kenperlin/chalktalk/wiki/UI)
+* [Usage and UI](./UI)
