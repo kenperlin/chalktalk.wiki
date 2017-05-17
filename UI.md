@@ -1,10 +1,16 @@
+> NOTE : Currently as a FAQ format. A clean API/Manual could supersede this FAQ.
+
 ### How to 'publish' a shape ?
 
 > Press `[=]` to display the glyphs list > Choice a glyph : single-click or drag and drop it
 > Raw glyph is published > Single-click on it.
 
+### How to see possible interaction with the background ?
+Press `[space]` > Fly over the background : a radial context appears.
+![](https://i.stack.imgur.com/tiGxf.png)
+
 ### How to see possible interactions with a glyph ?
-Press `[space]` > Fly over a glyph : radial context appears.
+Press `[space]` > Fly over a glyph : a radial context appears.
 
 ![](https://i.stack.imgur.com/o91nP.gif)
 
