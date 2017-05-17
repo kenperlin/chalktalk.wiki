@@ -144,10 +144,9 @@ The sketch class is an object, with functions:
 * `morphToGlyphSketch()` :
 
 
-###Sketch2D
+### Sketch2D
 
-* sketch2D()
-
+* `sketch2D()` : 
 
 ### Picture
 
