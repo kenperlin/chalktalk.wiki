@@ -6,7 +6,7 @@
 ### How to see possible interactions with a glyph ?
 Press `[space]` > Fly over a glyph : radial context appear.
 
-![](https://i.stack.imgur.com/wFAAs.gif)
+![](https://i.stack.imgur.com/o91nP.gif)
 
 Possible actions are written on the top, top-right, right, bottom-right, bottom, bottom-left, left, top-left of the shape. A dot `.` prefix means a `[left mouse click-then-release]` will be needed. A dash `-` prefix means a `[left-mouse click-keep-pressed-then-move]` will be needed.
 
