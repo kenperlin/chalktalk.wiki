@@ -12,3 +12,5 @@
     * [sketch](https://github.com/kenperlin/chalktalk/wiki/Sketch)
 
     * [ctmodeler](https://github.com/kenperlin/chalktalk/wiki/Chalktalk-Modeler-For-HTML5)
+
+* [Usage and UI](https://github.com/kenperlin/chalktalk/wiki/UI)
