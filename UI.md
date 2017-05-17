@@ -4,7 +4,7 @@
 > Raw glyph is published > Single-click on it.
 
 ### How to see possible interactions with a glyph ?
-Press `[space]` > Fly over a glyph : radial context appear.
+Press `[space]` > Fly over a glyph : radial context appears.
 
 ![](https://i.stack.imgur.com/o91nP.gif)
 
