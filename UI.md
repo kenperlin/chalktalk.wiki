@@ -28,6 +28,9 @@ Double code out of the code frame.
 
 ### How to group object ?
 
+
+
 ### Which symbols to focus on for teaching ?
 - grapher
 - pendulum
+- Matrix
