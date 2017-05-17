@@ -1,5 +1,10 @@
 > NOTE : Currently as a FAQ format. A clean API/Manual could supersede this FAQ.
 
+
+### How to see the list of available glyphs ?
+Press `[=]` > Fly over the background : a radial context appears.
+![]( https://i.stack.imgur.com/fpMpu.png)
+
 ### How to 'publish' a shape ?
 
 > Press `[=]` to display the glyphs list > Choice a glyph : single-click or drag and drop it
