@@ -31,6 +31,6 @@ Double code out of the code frame.
 ### How to group objects ?
 
 ### Which symbols to focus on for teaching ?
-- grapher
-- pendulum
+- Grapher
+- Pendulum
 - Matrix
