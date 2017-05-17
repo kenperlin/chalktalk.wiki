@@ -14,8 +14,10 @@ npm install                                        # install chalktalk server's 
 # Running the server
 
 ## macOS or Linux
+On macOS, open the terminal: `./run`
+On linux, open the terminal: `./run.linux`
 
-You should be able to just run the `run` script from the terminal. This will run a node.js server in the background and try to automatically open Chrome to the Chalktalk URL.
+This will run a node.js server in the background and try to automatically open Chrome to the Chalktalk URL.
 
 ## Windows
 
