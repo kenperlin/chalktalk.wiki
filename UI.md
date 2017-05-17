@@ -1,0 +1,29 @@
+### How to 'publish' a shape ?
+
+> Press `[=]` to display the glyphs list > Choice a glyph : single-click or drag and drop it
+> Raw glyph is published > Single-click on it.
+
+### How to see possible interactions with a glyph ?
+Press `[space]` > Fly over a glyph : radial context appear. 
+[image here]
+Possible actions are written on the top, top-right, right, bottom-right, bottom, bottom-left, left, top-left of the shape. A dot `.` prefix means a `[left mouse click-then-release]` will be needed. A dash `-` prefix means a `[left-mouse click-keep-pressed-then-move]` will be needed.
+
+
+### How to apply an action to a glyph ?
+Press `[space]` > Fly over your glyph : radial context appear
+> Find where is located your action and its prefix, either dot `.` or `-`
+> Follow action prescribed.
+
+### Image sequence
+
+### How to modify variable in code, save it, and run it ?
+**Open code editor :**
+> Click glyph > Click on bottom-right of glyph (action `-params/code` ) > Go over glyph : `[left-mouse-press + slide horizontally + release]`.
+
+**Save code :**
+> When code editor is open, press back-quote [`]
+
+### How to toggle back (hide) a code ?
+Double code out of the code frame.
+
+### Which symbols to focus on for teaching ?
