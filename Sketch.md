@@ -1,10 +1,6 @@
-===========================
-Sketch.js
-===========================
+# Sketch.js
 
-------------
-API Overview
-------------
+## API Overview
 
 *Prototypes*
 
@@ -17,9 +13,7 @@ Picture_ //probably will go away
 FreehandSketch_ //is inside of Sketch
 
 
-******
-Sketch
-******
+### Sketch
 
 The sketch class is an object, with functions:
 
@@ -150,18 +144,11 @@ The sketch class is an object, with functions:
 * `morphToGlyphSketch()` :
 
 
-********
-Sketch2D
-********
+###Sketch2D
 
 * sketch2D()
 
 
-*******
-Picture
-*******
+### Picture
 
-
-**************
-FreehandSketch
-**************
+## FreehandSketch
