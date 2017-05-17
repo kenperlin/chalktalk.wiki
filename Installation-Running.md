@@ -1,4 +1,3 @@
-# Installing Chalktalk
 ## Prerequise
 First, ensure you have [Node.js](https://nodejs.org/en/) installed.
 
