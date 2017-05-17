@@ -9,7 +9,7 @@ Press `[space]` > Fly over a glyph : radial context appears.
 ![](https://i.stack.imgur.com/o91nP.gif)
 
 Possible actions are written on the top, top-right, right, bottom-right, bottom, bottom-left, left, top-left of the shape. A dot `.` prefix means a `[left mouse click-then-release]` will be needed. A dash `-` prefix means a `[left-mouse click-keep-pressed-then-move]` will be needed.
-
+Get your cursor near one of this action : the detailed way to activate that action appears on the center. Read and follow strictly.
 
 ### How to apply an action to a glyph ?
 Press `[space]` > Fly over your glyph : radial context appear
