@@ -7,4 +7,4 @@
   * [g](./g.js)
   * [sketch](./Sketch)
   * [ctmodeler](./Chalktalk-Modeler-For-HTML5)
-* [Usage and UI](./UI)
+* [FAQ, Usage, UI](./FAQ)
