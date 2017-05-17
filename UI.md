@@ -1,5 +1,9 @@
 > NOTE : Currently as a FAQ format. A clean API/Manual could supersede this FAQ.
 
+The two entry points are the :
+* [`=`] : access to the glyphs list.
+* [`space`] : display helpers/hints to learn the system.
+
 ### How to see the list of available glyphs ?
 Press `[=]` > Fly over the background : a radial context appears.
 ![]( https://i.stack.imgur.com/fpMpu.png)
