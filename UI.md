@@ -5,7 +5,9 @@ Via keyboards, the two entry points are :
 * [`=`] : access to the glyphs list.
 * [`space`] : display helpers/hints to learn the system.
 
-Some glyphs ouput variable values, and/or can take variable input.
+Most interaction can be done with clicks, drags, releases, with the right sequence.
+
+Some glyphs ouput variable values, and/or can take variable input. Accordingly, glyphs can be chained as visual functions affecting the following.
 
 ### How to see the list of available glyphs ?
 Press `[=]` > Fly over the background : a radial context appears.
