@@ -1,6 +1,5 @@
 > NOTE : Currently as a FAQ format. A clean API/Manual could supersede this FAQ.
 
-
 ### How to see the list of available glyphs ?
 Press `[=]` > Fly over the background : a radial context appears.
 ![]( https://i.stack.imgur.com/fpMpu.png)
@@ -27,8 +26,6 @@ Press `[space]` > Fly over your glyph : radial context appear
 Find where is located your action, notice its prefix (either dot `.` for 'click' or `-` for drag).
 Follow action prescribed.
 
-### Image sequence
-
 ### How to modify variable in code, save it, and run it ?
 **Open code editor :**
 Click glyph > Click on bottom-right of glyph (action `-params/code` ) > Go over glyph : `[left-mouse-press + slide horizontally + release]`.
@@ -39,9 +36,15 @@ When code editor is open, press back-quote [`]
 ### How to toggle back (hide) a code ?
 Double code out of the code frame.
 
-### How to group objects ?
-
 ### Which symbols to focus on for teaching ?
 - Grapher
 - Pendulum
 - Matrix
+
+### How to group objects ?
+
+### Image sequence
+
+### How to draw a 3D object ?
+![](https://i.stack.imgur.com/e8bUh.gif)
+
