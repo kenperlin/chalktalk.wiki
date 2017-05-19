@@ -12,16 +12,16 @@ npm install                                        # install chalktalk server's 
 
 # Running the server
 
-## macOS or Linux
-On macOS, open the terminal then run : `./run`
 
-On linux, open the terminal then run : `./run.linux`
+On macOS, open the terminal, go into `/chalktalk` (project's root), then run : `./run`
+
+On linux, open the terminal, go into `/chalktalk` (project's root), then run : `./run.linux`
 
 This will run a node.js server in the background and try to automatically open Chrome to the Chalktalk URL.
 
 ## Windows
 
-The `run` script doesn't work on Windows, but you can still run Chalktalk by running `node server/main.js` from the Chalktalk directory (project's root).
+On Windows, open the terminal, go into `/chalktalk` (project's root), then run : `node server/main.js`.
 
 # Running Chalktalk
 Within your web browser, open `localhost:11235`. You can now use Chalktalk.
