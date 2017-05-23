@@ -56,5 +56,6 @@ Double code out of the code frame.
 ### Image sequence
 
 ### How to draw a 3D object ?
+First, draw the system via ↓→← (❶❷❸), then the profile of your shape (❹). Double(?) click.
 ![](https://i.stack.imgur.com/e8bUh.gif)
 
