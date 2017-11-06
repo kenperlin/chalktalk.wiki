@@ -22,7 +22,7 @@ For example, to zoom out on the whole ChalkTalk space, you can click
 once on the background, move the mouse up, and (while on empty space)
 click again.
 
-Now try drawing a known object.  Draw a square in two strokes: first starting on the bottom-right and going right and up, then starting a second stroke and going left and down. 
+Now try drawing a known object.  Draw a square in two strokes: first starting on the bottom-left and going right and up, then starting a second stroke and going left and down. 
 
 ![](images/square.png)
 
