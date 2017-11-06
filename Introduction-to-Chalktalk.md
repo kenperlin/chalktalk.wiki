@@ -10,7 +10,7 @@ Chalktalk's interface consists primarily of two conventions:
 
 However, as a helpful tool for beginners, pressing Space activates "help mode", which makes these radial menus visible.
 
-![](images/help-mode.png)
+![](images/helpmode.png)
 
 Try pressing Space and hovering over the background.  You'll see a radial menu of
 possible commands.  These options are accessed by clicking once,
