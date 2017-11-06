@@ -3,11 +3,11 @@ ChalkTalk's GUI-less GUI.
 
 First, see the README on basic directions for installing and starting
 ChalkTalk.  Also note the keyboard shortcuts for tips: `x` for
-keyboard commands, or hold Space over an object or the background for
+keyboard commands, or press Space and hover over an object or the background for
 a list of possible commands.
 
 Once you have ChalkTalk running and have drawn a few things, try
-holding Space over the background.  You'll see a radial menu of
+pressing Space and hovering over the background.  You'll see a radial menu of
 possible commands.  These options are accessed by clicking once,
 moving the mouse in the given direction, and clicking again.  Most of
 ChalkTalk's commands can be accessed by this kind of click-move-click
