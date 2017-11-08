@@ -1,6 +1,6 @@
 # How to create a sketch
 
-First, create a .js file in the `sketches/` folder.
+First, create a .js file in the `sketches/` folder (or copy a beginner template from the `sketch_templates` folder and follow along).
 
 In this sketch file, create an anonymous function. This function will be set as the `init` function of the sketch.
 
