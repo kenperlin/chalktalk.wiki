@@ -1,4 +1,4 @@
-## Prerequise
+## Prerequisite
 First, ensure you have [Node.js](https://nodejs.org/en/) installed.
 
 ## Install
