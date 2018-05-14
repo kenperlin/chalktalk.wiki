@@ -10,7 +10,8 @@ cd ./chalktalk/server/
 npm install                                                  # install chalktalk server's dependencies in server/node_modules
 ```
 
-(Extra Step for Windows:) Here you need python27 installed in your machine, not python3. Please install python27 and add that folder to PATH env variable. Then restart the terminal and run ```npm install```.
+(Extra Steps for Installation on Windows:) Here you need (specifically) Python 2.7. Please install python27 and add that folder to the PATH env variable. Next, you must install Windows build tools. 
+Last, restart the terminal and run ```npm install```.
 
 # Running the server
 
