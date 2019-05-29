@@ -12,7 +12,7 @@ npm install                                                  # install chalktalk
 
 ### Extra Steps for Installation on Windows
 You need (specifically) Python 2.7. Please install python27 and add that folder to the PATH env variable. In addition, you must install Windows build tools. 
-Once Python 2.7 and Windows build tools are installed, restart the terminal and run ```npm install```.
+Once Python 2.7 is installed, restart the terminal and run ```npm install```.
 
 # Running the server
 
